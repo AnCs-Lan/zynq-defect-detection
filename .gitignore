@@ -1,0 +1,10 @@
+/build/
+/verification/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
+__pycache__/
+*.pyc
+.DS_Store

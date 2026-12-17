@@ -1,0 +1,20 @@
+{
+  "options": {
+    "ip": "192.168.1.10",
+    "bind": "192.168.1.2",
+    "suite": "visual",
+    "duration": 60,
+    "perf_mode": 0,
+    "fps": 10,
+    "gap_us": 150,
+    "seed": 352604813,
+    "hold": 3.0,
+    "out": "verification"
+  },
+  "passed": true,
+  "tests": 20,
+  "failures": 0,
+  "unexpected": [],
+  "performance": {},
+  "aborted": ""
+}

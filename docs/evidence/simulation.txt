@@ -1,0 +1,16 @@
+PASS: 76800 pixels, 1 commit
+PASS empty G=T A=0 K=0 transfer+processing=8070 us (sim)
+PASS corners, diagonal, U A=12 K=6 transfer+processing=8075 us (sim)
+PASS Amin inclusive A=12 K=1 transfer+processing=8074 us (sim)
+PASS all filtered A=12 K=0 transfer+processing=8073 us (sim)
+PASS basic after multi A=12 K=0 transfer+processing=3462 us (sim)
+PASS full frame A=76800 K=1 transfer+processing=28075 us (sim)
+PASS 32-bit Amin A=76800 K=1 transfer+processing=28075 us (sim)
+PASS Amin above 16-bit range A=76800 K=0 transfer+processing=28053 us (sim)
+PASS ROI excludes bridge A=4260 K=2 transfer+processing=9193 us (sim)
+PASS ring and isolated center A=161 K=2 transfer+processing=8122 us (sim)
+PASS random A=38275 K=2114 transfer+processing=19913 us (sim)
+PASS capacity A=4096 K=4096 transfer+processing=10118 us (sim)
+PASS capacity+ overflow
+PASS recovery A=4160 K=0 transfer+processing=8819 us (sim)
+PASS binary retains filtered pixels A=4160 K=0 transfer+processing=8819 us (sim)

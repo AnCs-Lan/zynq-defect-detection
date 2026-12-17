@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2380" height="1570" viewBox="0 -150 2380 1570" lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">soc_top · RTL 模块层次与关键连线</title>
+<desc id="desc">按实际实例关系嵌套，左侧为 PS 和 AXI 接口，右侧为帧控制、基础检测、四连通检测与 HDMI。重复实例以乘号合并，选取主要信号，省略通用时钟、复位与内部握手。</desc>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<rect x="0" y="-150" width="2380" height="1570" rx="0" fill="#06080b" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<g id="soc_top">
+<rect x="23" y="-127" width="2334" height="1524" rx="17" fill="#06080b" stroke="#89919b" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="1190.0" y="-70.05" font-size="37" font-weight="700" fill="#f2f4f6">soc_top</text>
+<text x="237" y="-73.6" font-size="24" font-weight="700" fill="#bfcbd5">RTL    /    模块层次与关键连线</text>
+<polyline points="1344,-83 1394,-83" fill="none" stroke="#4b9bff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1378.0,-93.0 L1394,-83 L1378.0,-73.0" fill="none" stroke="#4b9bff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1476" y="-75.3" font-size="22" font-weight="400" fill="#4b9bff">请求与控制</text>
+<polyline points="1574,-83 1624,-83" fill="none" stroke="#22c5b4" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1608.0,-93.0 L1624,-83 L1608.0,-73.0" fill="none" stroke="#22c5b4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1706" y="-75.3" font-size="22" font-weight="400" fill="#22c5b4">数据与结果</text>
+<polyline points="1804,-83 1854,-83" fill="none" stroke="#ffc66d" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1838.0,-93.0 L1854,-83 L1838.0,-73.0" fill="none" stroke="#ffc66d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1936" y="-75.3" font-size="22" font-weight="400" fill="#ffc66d">缓冲与换帧</text>
+<polyline points="2034,-83 2084,-83" fill="none" stroke="#bea8ff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2068.0,-93.0 L2084,-83 L2068.0,-73.0" fill="none" stroke="#bea8ff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2166" y="-75.3" font-size="22" font-weight="400" fill="#bea8ff">视频输出</text>
+<g id="ps_system_wrapper">
+<rect x="55" y="-36" width="470" height="1398" rx="17" fill="#0a0e13" stroke="#758699" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="290.0" y="10.85" font-size="31" font-weight="700" fill="#f2f4f6">ps_system_wrapper</text>
+<g id="ps_system">
+<rect x="79" y="40" width="422" height="1297" rx="17" fill="#0b1016" stroke="#506a82" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="290.0" y="85.45" font-size="27" font-weight="700" fill="#f2f4f6">ps_system  ·  BD</text>
+<g id="processing_system7">
+<rect x="103" y="225" width="374" height="108" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="290.0" y="271.75" font-size="25" font-weight="400" fill="#f2f4f6">processing_system7</text>
+<text x="290.0" y="304.35" font-size="21" font-weight="400" fill="#bfcbd5">PS  /  DDR  /  GEM0</text>
+</g>
+<g id="proc_sys_reset">
+<rect x="103" y="115" width="211" height="78" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="208.5" y="162.05" font-size="23" font-weight="400" fill="#f2f4f6">proc_sys_reset</text>
+</g>
+<g id="xlconstant">
+<rect x="330" y="115" width="147" height="78" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="403.5" y="160.3" font-size="18" font-weight="400" fill="#f2f4f6">xlconstant ×2</text>
+</g>
+<polyline points="290,333 290,418" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="379" y="379.0" font-size="20" font-weight="400" fill="#bfcbd5">M_AXI_GP0</text>
+<g id="axi_interconnect">
+<rect x="103" y="418" width="374" height="178" rx="17" fill="#0b1016" stroke="#617386" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="290.0" y="460.1" font-size="26" font-weight="700" fill="#f2f4f6">axi_interconnect</text>
+<g id="s00_couplers">
+<rect x="123" y="488" width="334" height="85" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="290.0" y="522.2" font-size="22" font-weight="400" fill="#f2f4f6">s00_couplers</text>
+<text x="290.0" y="555.85" font-size="21" font-weight="400" fill="#bfcbd5">auto_pc  ·  AXI3 → AXI4-Lite</text>
+</g>
+</g>
+<polyline points="290,596 290,702" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="353" y="655.7" font-size="22" font-weight="400" fill="#bfcbd5">S_AXI</text>
+<g id="axi_frame_if">
+<rect x="103" y="702" width="374" height="607" rx="17" fill="#0b121c" stroke="#7189a3" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="290.0" y="747.8" font-size="28" font-weight="700" fill="#f2f4f6">axi_frame_if</text>
+<g id="axi_lite_slave">
+<rect x="125" y="781" width="330" height="85" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="290.0" y="816.25" font-size="25" font-weight="400" fill="#f2f4f6">axi_lite_slave</text>
+<text x="290.0" y="848.85" font-size="21" font-weight="400" fill="#bfcbd5">AXI 读写握手</text>
+</g>
+<g id="frame_ingress">
+<rect x="125" y="907" width="330" height="112" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="290.0" y="955.75" font-size="25" font-weight="400" fill="#f2f4f6">frame_ingress</text>
+<text x="290.0" y="988.35" font-size="21" font-weight="400" fill="#bfcbd5">32 位拆成 4 个灰度像素</text>
+</g>
+<g id="frame_reg_bank">
+<rect x="125" y="1145" width="330" height="108" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="290.0" y="1191.75" font-size="25" font-weight="400" fill="#f2f4f6">frame_reg_bank</text>
+<text x="290.0" y="1224.35" font-size="21" font-weight="400" fill="#bfcbd5">参数、命令与结果寄存器</text>
+</g>
+<polyline points="125,822 114,822 114,1199 125,1199" fill="none" stroke="#788693" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,1019 290,1145" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="353" y="1087.0" font-size="20" font-weight="400" fill="#bfcbd5">像素字</text>
+</g>
+</g>
+</g>
+<g id="system_top">
+<rect x="654" y="-36" width="1671" height="1398" rx="17" fill="#0a0e13" stroke="#758699" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="1489.5" y="14.9" font-size="34" font-weight="700" fill="#f2f4f6">system_top</text>
+<g id="frame_buffer_ctrl">
+<rect x="698" y="82" width="392" height="315" rx="17" fill="#16150f" stroke="#ffc66d" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="894.0" y="133.15" font-size="29" font-weight="700" fill="#f2f4f6">frame_buffer_ctrl</text>
+<text x="894.0" y="164.35" font-size="21" font-weight="400" fill="#bfcbd5">原图与边框掩码同步换帧</text>
+<g id="cdc_sync">
+<rect x="718" y="196" width="352" height="81" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="894.0" y="228.9" font-size="24" font-weight="400" fill="#f2f4f6">cdc_sync  ×2</text>
+<text x="894.0" y="261.85" font-size="21" font-weight="400" fill="#bfcbd5">swap_req / swap_ack</text>
+</g>
+<text x="894" y="322.35" font-size="21" font-weight="400" fill="#f2f4f6">场消隐时切换前缓冲与显示配置</text>
+<text x="894" y="361.35" font-size="21" font-weight="400" fill="#f2f4f6">确认后切换后缓冲，恢复写许可</text>
+</g>
+<g id="frame_process_ctrl">
+<rect x="698" y="492" width="392" height="105" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="894.0" y="537.95" font-size="27" font-weight="400" fill="#f2f4f6">frame_process_ctrl</text>
+<text x="894.0" y="569.85" font-size="21" font-weight="400" fill="#bfcbd5">写帧、检测与提交</text>
+</g>
+<g id="frame_reader">
+<rect x="698" y="685" width="392" height="91" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="894.0" y="723.95" font-size="27" font-weight="400" fill="#f2f4f6">frame_reader</text>
+<text x="894.0" y="755.85" font-size="21" font-weight="400" fill="#bfcbd5">顺序扫描后缓冲</text>
+</g>
+<g id="frame_buffer_mem">
+<rect x="698" y="868" width="392" height="204" rx="17" fill="#0b1016" stroke="#758699" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="894.0" y="909.8" font-size="28" font-weight="700" fill="#f2f4f6">frame_buffer_mem</text>
+<text x="894" y="939.65" font-size="19" font-weight="400" fill="#bfcbd5">检测读后缓冲，显示读前缓冲</text>
+<g id="frame_ram">
+<rect x="718" y="958" width="352" height="89" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="894.0" y="995.25" font-size="25" font-weight="400" fill="#f2f4f6">frame_ram  ×2</text>
+<text x="894.0" y="1027.85" font-size="21" font-weight="400" fill="#bfcbd5">前后缓冲  /  320 × 240 × 8 位</text>
+</g>
+</g>
+<g id="defect_core">
+<rect x="1317" y="207" width="420" height="388" rx="17" fill="#0b1016" stroke="#758699" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="1527.0" y="253.5" font-size="30" font-weight="700" fill="#f2f4f6">defect_core</text>
+<g id="pixel_coord_gen">
+<rect x="1339" y="271" width="376" height="59" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="1527.0" y="309.25" font-size="25" font-weight="400" fill="#f2f4f6">pixel_coord_gen</text>
+</g>
+<g id="roi_detector">
+<rect x="1339" y="350" width="376" height="59" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="1527.0" y="388.25" font-size="25" font-weight="400" fill="#f2f4f6">roi_detector</text>
+</g>
+<g id="threshold_detector">
+<rect x="1339" y="429" width="376" height="59" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="1527.0" y="467.25" font-size="25" font-weight="400" fill="#f2f4f6">threshold_detector</text>
+</g>
+<g id="area_counter">
+<rect x="1339" y="515" width="179" height="58" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="1428.5" y="551.7" font-size="22" font-weight="400" fill="#f2f4f6">area_counter</text>
+</g>
+<g id="bbox_detector">
+<rect x="1534" y="515" width="181" height="58" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="1624.5" y="551.7" font-size="22" font-weight="400" fill="#f2f4f6">bbox_detector</text>
+</g>
+<polyline points="1527,330 1527,350" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1527,409 1527,429" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1428,515 1428,501 1624,501 1624,515" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1527,488 1527,501" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ccl_top">
+<rect x="1317" y="706" width="420" height="366" rx="17" fill="#081817" stroke="#168d85" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="1527.0" y="752.5" font-size="30" font-weight="700" fill="#f2f4f6">ccl_top</text>
+<text x="1527" y="786.35" font-size="21" font-weight="400" fill="#a9dcd4">mode = 1   ·   面积 ≥ Amin 时保留</text>
+<g id="ccl_walk">
+<rect x="1339" y="805" width="376" height="77" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="1527.0" y="836.25" font-size="25" font-weight="400" fill="#f2f4f6">ccl_walk</text>
+<text x="1527.0" y="868.85" font-size="21" font-weight="400" fill="#bfcbd5">四邻域遍历</text>
+</g>
+<g id="ccl_overlay">
+<rect x="1339" y="908" width="376" height="142" rx="17" fill="#0b211f" stroke="#219488" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="1527.0" y="946.75" font-size="25" font-weight="700" fill="#f2f4f6">ccl_overlay</text>
+<g id="front_mask">
+<rect x="1360" y="967" width="334" height="64" rx="10" fill="#10151b" stroke="#627487" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="1527.0" y="1007.05" font-size="23" font-weight="400" fill="#f2f4f6">前缓冲  /  4 位边框掩码</text>
+</g>
+</g>
+<polyline points="1527,882 1527,908" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="result_select">
+<rect x="1317" y="1170" width="420" height="111" rx="10" fill="#10151b" stroke="#627487" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="1527.0" y="1218.25" font-size="25" font-weight="400" fill="#f2f4f6">结果提交  /  result_valid</text>
+<text x="1527.0" y="1250.85" font-size="21" font-weight="400" fill="#bfcbd5">mode = 0 选 basic_done，1 选 ccl_done</text>
+</g>
+<g id="clk_wiz_0">
+<rect x="1930" y="207" width="169" height="94" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="2014.5" y="246.05" font-size="23" font-weight="400" fill="#f2f4f6">clk_wiz_0</text>
+<text x="2014.5" y="279.35" font-size="21" font-weight="400" fill="#bfcbd5">像素时钟及 5×</text>
+</g>
+<g id="key_debounce">
+<rect x="2117" y="207" width="167" height="94" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="2200.5" y="245.35" font-size="21" font-weight="400" fill="#f2f4f6">key_debounce</text>
+<text x="2200.5" y="279.35" font-size="21" font-weight="400" fill="#bfcbd5">显示切换</text>
+</g>
+<g id="video_top">
+<rect x="1930" y="368" width="354" height="704" rx="17" fill="#0b1016" stroke="#758699" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="2107.0" y="417.5" font-size="30" font-weight="700" fill="#f2f4f6">video_top</text>
+<g id="video_timing">
+<rect x="1952" y="445" width="310" height="88" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="2107.0" y="481.75" font-size="25" font-weight="400" fill="#f2f4f6">video_timing</text>
+<text x="2107.0" y="514.35" font-size="21" font-weight="400" fill="#bfcbd5">h_cnt  /  v_cnt</text>
+</g>
+<g id="rect_judge">
+<rect x="1952" y="559" width="310" height="90" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="2107.0" y="596.75" font-size="25" font-weight="400" fill="#f2f4f6">rect_judge  ×2</text>
+<text x="2107.0" y="629.35" font-size="21" font-weight="400" fill="#bfcbd5">ROI 框与整体框</text>
+</g>
+<g id="image_addr_gen">
+<rect x="1952" y="701" width="310" height="91" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="2107.0" y="739.25" font-size="25" font-weight="400" fill="#f2f4f6">image_addr_gen</text>
+<text x="2107.0" y="771.85" font-size="21" font-weight="400" fill="#bfcbd5">生成前缓冲读地址</text>
+</g>
+<g id="subpixel">
+<rect x="1952" y="876" width="310" height="91" rx="10" fill="#10151b" stroke="#627487" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="2107.0" y="914.25" font-size="25" font-weight="400" fill="#f2f4f6">选择子像素</text>
+<text x="2107.0" y="946.85" font-size="21" font-weight="400" fill="#bfcbd5">ccl_border[subpixel]</text>
+</g>
+<g id="rgb_mux">
+<rect x="1952" y="992" width="310" height="58" rx="10" fill="#10151b" stroke="#627487" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="2107.0" y="1029.05" font-size="23" font-weight="400" fill="#f2f4f6">RGB 颜色选择</text>
+</g>
+<polyline points="2107,967 2107,992" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="hdmi_top">
+<rect x="1930" y="1159" width="354" height="178" rx="17" fill="#0b1016" stroke="#758699" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="2107.0" y="1200.8" font-size="28" font-weight="700" fill="#f2f4f6">hdmi_top</text>
+<g id="tmds_encoder">
+<rect x="1948" y="1217" width="318" height="45" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="2107.0" y="1247.2" font-size="22" font-weight="400" fill="#f2f4f6">tmds_encoder  ×3</text>
+</g>
+<g id="hdmi_serializer">
+<rect x="1948" y="1274" width="318" height="45" rx="10" fill="#13191f" stroke="#697a89" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="2107.0" y="1304.2" font-size="22" font-weight="400" fill="#f2f4f6">hdmi_serializer  ×3</text>
+</g>
+<polyline points="2107,1262 2107,1274" fill="none" stroke="#788693" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g id="key-signals">
+<polyline points="455,931 586,931 586,545 696,545" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680.0,535.0 L696,545 L680.0,555.0" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="589" y="475.0" font-size="20" font-weight="400" fill="#4b9bff">frame_req</text>
+<text x="589" y="503.0" font-size="20" font-weight="400" fill="#4b9bff">write_done</text>
+<polyline points="455,992 716,992" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700.0,982.0 L716,992 L700.0,1002.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="589" y="968.0" font-size="20" font-weight="400" fill="#22c5b4">source_wr_*</text>
+<g id="buffer-swap">
+<polyline points="746,492 746,399" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M736.0,415.0 L746,399 L756.0,415.0" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="828" y="436.0" font-size="20" font-weight="400" fill="#ffc66d">frame_ready</text>
+<text x="828" y="464.0" font-size="20" font-weight="400" fill="#ffc66d">display_cfg</text>
+<polyline points="1060,397 1060,490" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1070.0,474.0 L1060,490 L1050.0,474.0" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="976" y="451.0" font-size="20" font-weight="400" fill="#ffc66d">write_allowed</text>
+<polyline points="1930,415 1850,415 1850,98 1092,98" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1108.0,108.0 L1092,98 L1108.0,88.0" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1480" y="78.7" font-size="22" font-weight="400" fill="#ffc66d">frame_switch_point    ·    场消隐起点</text>
+<polyline points="1090,169 1792,169 1792,558 1928,558" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1912.0,548.0 L1928,558 L1912.0,568.0" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1442" y="150.7" font-size="22" font-weight="400" fill="#ffc66d">cfg_active  ·  display_mode  ·  display_valid</text>
+<polyline points="1090,313 1120,313 1120,927 1092,927" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1108.0,937.0 L1092,927 L1108.0,917.0" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1120" cy="927" r="5.5" fill="#ffc66d"/>
+<g transform="translate(1142 727) rotate(-90)">
+<text x="0" y="7.35" font-size="21" font-weight="400" fill="#ffc66d">back_buffer   /   front_buffer</text>
+</g>
+</g>
+<polyline points="894,597 894,683" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M904.0,667.0 L894,683 L884.0,667.0" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="993" y="645.7" font-size="22" font-weight="400" fill="#4b9bff">detect_start</text>
+<polyline points="894,776 894,866" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M904.0,850.0 L894,866 L884.0,850.0" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="990" y="827.7" font-size="22" font-weight="400" fill="#4b9bff">rd_addr</text>
+<polyline points="1090,987 1204,987 1204,459 1337,459" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1321.0,449.0 L1337,459 L1321.0,469.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1215" y="431.7" font-size="22" font-weight="400" fill="#22c5b4">sys_rd_data</text>
+<polyline points="1527,595 1527,704" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1537.0,688.0 L1527,704 L1517.0,688.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1414" y="650.7" font-size="22" font-weight="400" fill="#22c5b4">pixel_x / pixel_y</text>
+<text x="1414" y="678.7" font-size="22" font-weight="400" fill="#22c5b4">defect_valid</text>
+<polyline points="1952,747 1828,747 1828,982 1696,982" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1712.0,992.0 L1696,982 L1712.0,972.0" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1832" y="679.7" font-size="22" font-weight="400" fill="#4b9bff">pixel_addr</text>
+<text x="1832" y="707.7" font-size="22" font-weight="400" fill="#4b9bff">pixel_rd_en</text>
+<polyline points="1694,1013 1860,1013 1860,921 1950,921" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1934.0,911.0 L1950,921 L1934.0,931.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1810" y="1051.7" font-size="22" font-weight="400" fill="#22c5b4">ccl_border</text>
+<polyline points="1317,548 1261,548 1261,1143 1364,1143 1364,1168" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1374.0,1152.0 L1364,1168 L1354.0,1152.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1626,1072 1626,1168" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1636.0,1152.0 L1626,1168 L1616.0,1152.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1731" y="1104.35" font-size="21" font-weight="400" fill="#22c5b4">ccl_done</text>
+<text x="1357" y="1104.35" font-size="21" font-weight="400" fill="#22c5b4">basic_done</text>
+<polyline points="1251,1121 1271,1121" fill="none" stroke="#0a0e13" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1616,1121 1636,1121" fill="none" stroke="#0a0e13" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="908,1072 908,1121 1982,1121 1982,1052" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1972.0,1068.0 L1982,1052 L1992.0,1068.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1090" y="1101.7" font-size="22" font-weight="400" fill="#22c5b4">gray  [7:0]</text>
+<polyline points="2200,301 2200,366" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2210.0,350.0 L2200,366 L2190.0,350.0" fill="none" stroke="#4b9bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2117" y="340.35" font-size="21" font-weight="400" fill="#4b9bff">dis_mod</text>
+<polyline points="2197,1072 2197,1157" fill="none" stroke="#bea8ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M2207.0,1141.0 L2197,1157 L2187.0,1141.0" fill="none" stroke="#bea8ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2132" y="1123.7" font-size="22" font-weight="400" fill="#bea8ff">RGB / DE</text>
+<polyline points="1317,1225 457,1225" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M473.0,1235.0 L457,1225 L473.0,1215.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="914" y="1197.65" font-size="19" font-weight="400" fill="#22c5b4">result_valid  ·  result_area  ·  result_bbox  ·  ccl_count</text>
+<polyline points="1171,978 1171,996" fill="none" stroke="#0a0e13" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1171,1112 1171,1130" fill="none" stroke="#0a0e13" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1111,541 1129,541" fill="none" stroke="#0a0e13" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1171,1225 1171,541 1092,541" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1108.0,551.0 L1092,541 L1108.0,531.0" fill="none" stroke="#22c5b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1171" cy="1225" r="5.5" fill="#22c5b4"/>
+<g transform="translate(1191 725) rotate(-90)">
+<text x="0" y="7.0" font-size="20" font-weight="400" fill="#22c5b4">result_valid  /  result_bbox</text>
+</g>
+<polyline points="1162,927 1180,927" fill="none" stroke="#0a0e13" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1195,927 1213,927" fill="none" stroke="#0a0e13" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1252,927 1270,927" fill="none" stroke="#0a0e13" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1120,927 1315,927" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1299.0,917.0 L1315,927 L1299.0,937.0" fill="none" stroke="#ffc66d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="970" y="1318.0" font-size="20" font-weight="400" fill="#90a2b3">实心点表示分支   ·   虚线框为内部逻辑   ·   ×N 表示重复实例</text>
+</g>
+</g>
+</svg>
